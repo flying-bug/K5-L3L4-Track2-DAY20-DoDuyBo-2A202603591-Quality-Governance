@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "case": "minor_rename",
+      "core": "BLOCK",
+      "core_reason": "BREAKING_REQUIRES_MAJOR",
+      "breaking_exit": 1,
+      "ci_exit": 0,
+      "junit": "dcc_minor_rename.xml",
+      "breaking_changes": [
+        "ERROR Removed schema.orders.properties.status"
+      ]
+    },
+    {
+      "case": "major_unapproved",
+      "core": "BLOCK",
+      "core_reason": "MISSING_CONSUMER_APPROVAL",
+      "breaking_exit": 1,
+      "ci_exit": 0,
+      "junit": "dcc_major_unapproved.xml",
+      "breaking_changes": [
+        "ERROR Removed schema.orders.properties.status"
+      ]
+    },
+    {
+      "case": "major_approved",
+      "core": "PASS",
+      "core_reason": "MIGRATION_VERIFIED",
+      "breaking_exit": 1,
+      "ci_exit": 0,
+      "junit": "dcc_major_approved.xml",
+      "breaking_changes": [
+        "ERROR Removed schema.orders.properties.status"
+      ]
+    }
+  ],
+  "explanation": "datacontract-cli chỉ so cấu trúc hai hợp đồng (breaking) và kiểm dữ liệu khớp schema (ci). breaking báo đổi tên status là phá tương thích ở cả ba ca vì nó không biết version, phê duyệt hay migration. ci đạt ở cả ba ca vì dữ liệu fixture khớp schema candidate. Cổng core thêm điều kiện tổ chức: bump major, phê duyệt của mọi consumer bắt buộc gắn SHA-256 candidate và migration, nên cùng một thay đổi cho BLOCK, BLOCK rồi PASS."
+}

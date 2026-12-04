@@ -1,6 +1,6 @@
 # Phần mở rộng
 
-Các điểm vào dưới đây là TODO chưa cài. Cách kiểm và tính điểm ở [STRETCH](../docs/STRETCH.md).
+Đã làm S1, S2, S4–S14: `python -m pytest tests/stretch -q` (cần `uv sync --locked --extra gx --extra obs`; S2 cần mạng lần đầu; S4 cần `python run.py up`). Bằng chứng ở `results/stretch/` (`dcc_parity.json` và ba JUnit `dcc_*.xml`, `marquez_jobs.json`, `erasure_plan.json`, `draft.odcs.yaml`, `draft_review.json`) và `results/llm_usage.jsonl`. S3 đã viết `policy/orders_authz.rego` nhưng chưa chạy `opa test` trên máy này. Cách kiểm và tính điểm ở [STRETCH](../docs/STRETCH.md).
 
 | Mã | Lệnh hoặc điểm vào | Bằng chứng |
 |---|---|---|
