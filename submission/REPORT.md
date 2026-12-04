@@ -1,5 +1,7 @@
 # Báo cáo công bố orders
 
+Học viên: Do Duy Bo · MSSV 2A202603591
+
 Trả lời năm câu R7 bằng kết quả của chính lần chạy đã nộp. Mỗi câu 3–6 câu văn, toàn báo cáo tối đa 2 trang. Nêu số đo hoặc ID, đường dẫn và cơ chế tạo kết quả.
 
 Giữ các tiêu đề và viết câu trả lời ngay dưới dòng nguồn số liệu.
